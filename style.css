@@ -1,0 +1,120 @@
+.regasterBtn {
+  background-color: #4caf4f;
+  color: #fff;
+}
+
+.regasterBtn:hover {
+  background-color: #4caf4f !important;
+  color: #f5f7fa;
+}
+
+.registerBtn {
+  background-color: #000000;
+  border: 1px solid #000;
+  height: 50px;
+  width: 200px;
+  top: 776px;
+  left: 776px;
+  color: #fff;
+  border-radius: 2.78px;
+}
+.registerBtn:hover {
+  background-color: black !important;
+  color: #fff;
+}
+.navbar-nav {
+  gap: 20.71px;
+}
+.headerColor {
+  background-color: #f5f7fa;
+}
+.colorDark {
+  color: #000000;
+}
+
+.none {
+  color: #9e9da2;
+}
+
+.lesson {
+  font-size: 44.55px;
+  font-family: Gilroy;
+  font-weight: 900;
+  size: 17.16px;
+  line-height: 100%;
+}
+.lesson div {
+  color: #4caf4f;
+}
+
+.feature-box {
+  text-align: center;
+  padding: 20px;
+}
+.feature-icon {
+  width: 50px;
+  height: 50px;
+  /* Placeholder styles for the green circles */
+  /* background-color: #66bb6a; A light green color */
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.central-image-placeholder {
+  /* Placeholder for the main green circle image */
+  background-color: #66bb6a;
+  border-radius: 50%;
+  height: 300px;
+  width: 300px;
+  margin: auto;
+  /* Flexbox utilities help center it vertically if needed */
+}
+
+    .section {
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .phone-box {
+        position: relative;
+        width: 300px; /* mobile size */
+        margin: 0 auto;
+    }
+
+    .phone-img {
+        width: 100%;
+        display: block;
+    }
+
+    /* Text mobile ke neeche rakhna */
+    .content-below {
+        margin-top: -20px;  /* mobile se thora sa upar lane ke liye */
+    }
+
+    .num {
+        font-size: 40px;
+        font-weight: 700;
+        color: #3cb371;
+        margin: 0;
+    }
+
+    .title {
+        font-size: 22px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    .desc {
+        font-size: 14px;
+        color: #555;
+        margin-top: 5px;
+    }
+
+    .icon {
+        width: 150px;
+        margin-top: 10px;
+    }
